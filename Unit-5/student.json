@@ -1,0 +1,14 @@
+{
+  "name": "Ranjeet Kumar",
+  "erpNumber": "00523",
+  "programme": "Bachelor of Technology (B.Tech)",
+  "branch": "Computer Science Engineering",
+  "university": "Rungta International Skills University, Bhilai",
+  "education": [
+    {"qualification": "Bachelor of Technology (B.Tech)", "details": "Computer Science Engineering · Rungta International Skills University, Bhilai", "status": "Currently pursuing"},
+    {"qualification": "Class 12", "details": "Govt Giriwar Inter College, Daltonganj"},
+    {"qualification": "Class 10", "details": "Govt Mukhdeo +2 High School, Manjhiaon"}
+  ],
+  "skills": ["HTML", "CSS", "JavaScript", "Problem Solving", "Programming Fundamentals"],
+  "about": "I am Ranjeet Kumar, a Bachelor of Technology student in Computer Science Engineering. I am interested in web development, programming and learning how technology can solve everyday problems. I enjoy practising new concepts and strengthening my technical and problem-solving skills."
+}
